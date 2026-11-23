@@ -1,0 +1,51 @@
+name: Update Province Extracts
+
+on:
+  schedule:
+    - cron: "0 3 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y osmium-tool curl
+          python3 -m pip install --quiet osmium
+
+      - name: Build JSON packs
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 scripts/build_json_packs.py
+
+      - name: Commit versions.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add versions.json
+          if git diff --staged --quiet; then
+            echo "No versions change"
+          else
+            git commit -m "chore: update versions.json $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Create Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="v$(date -u +%Y%m%d)"
+          gh release delete "$TAG" -y 2>/dev/null || true
+          git tag -f "$TAG"
+          git push -f origin "$TAG" || true
+          gh release create "$TAG" data/*-roads.json.gz \
+            --title "Province offline roads $TAG" \
+            --notes "Compact gzipped highway packs for Hud_2 offline mode."

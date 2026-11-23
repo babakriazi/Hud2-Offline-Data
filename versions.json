@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-11-23T10:00:00Z",
+  "version_tag": "20261123",
+  "source": "Geofabrik Iran → province highway extract → compact JSON",
+  "provinces": {
+    "tehran": {
+      "id": "tehran",
+      "name_fa": "تهران",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 2.74,
+      "count": 174880,
+      "file": "tehran-roads.json.gz",
+      "url": "https://github.com/babakriazi/Hud2-Offline-Data/releases/download/v20261123/tehran-roads.json.gz"
+    },
+    "alborz": {
+      "id": "alborz",
+      "name_fa": "البرز",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 0.67,
+      "count": 44203,
+      "file": "alborz-roads.json.gz",
+      "url": "https://github.com/babakriazi/Hud2-Offline-Data/releases/download/v20261123/alborz-roads.json.gz"
+    },
+    "isfahan": {
+      "id": "isfahan",
+      "name_fa": "اصفهان",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 2.38,
+      "count": 173180,
+      "file": "isfahan-roads.json.gz",
+      "url": "https://github.com/babakriazi/Hud2-Offline-Data/releases/download/v20261123/isfahan-roads.json.gz"
+    },
+    "fars": {
+      "id": "fars",
+      "name_fa": "فارس",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 3.04,
+      "count": 216993,
+      "file": "fars-roads.json.gz",
+      "url": "https://github.com/babakriazi/Hud2-Offline-Data/releases/download/v20261123/fars-roads.json.gz"
+    },
+    "razavi_khorasan": {
+      "id": "razavi_khorasan",
+      "name_fa": "خراسان رضوی",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 2.37,
+      "count": 160603,
+      "file": "razavi_khorasan-roads.json.gz",
+      "url": "https://github.com/babakriazi/Hud2-Offline-Data/releases/download/v20261123/razavi_khorasan-roads.json.gz"
+    },
+    "east_azerbaijan": {
+      "id": "east_azerbaijan",
+      "name_fa": "آذربایجان شرقی",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 1.46,
+      "count": 100097,
+      "file": "east_azerbaijan-roads.json.gz",
+      "url": "https://github.com/babakriazi/Hud2-Offline-Data/releases/download/v20261123/east_azerbaijan-roads.json.gz"
+    },
+    "mazandaran": {
+      "id": "mazandaran",
+      "name_fa": "مازندران",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 3.16,
+      "count": 215894,
+      "file": "mazandaran-roads.json.gz",
+      "url": "https://github.com/babakriazi/Hud2-Offline-Data/releases/download/v20261123/mazandaran-roads.json.gz"
+    },
+    "gilan": {
+      "id": "gilan",
+      "name_fa": "گیلان",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 1.34,
+      "count": 87671,
+      "file": "gilan-roads.json.gz",
+      "url": "https://github.com/babakriazi/Hud2-Offline-Data/releases/download/v20261123/gilan-roads.json.gz"
+    },
+    "khuzestan": {
+      "id": "khuzestan",
+      "name_fa": "خوزستان",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 1.68,
+      "count": 123220,
+      "file": "khuzestan-roads.json.gz",
+      "url": "https://github.com/babakriazi/Hud2-Offline-Data/releases/download/v20261123/khuzestan-roads.json.gz"
+    },
+    "qom": {
+      "id": "qom",
+      "name_fa": "قم",
+      "version": "20261123",
+      "updated": "2026-11-23",
+      "size_mb": 0.5,
+      "count": 32543,
+      "file": "qom-roads.json.gz",
+      "url": "https://github.com/babakriazi/Hud2-Offline-Data/releases/download/v20261123/qom-roads.json.gz"
+    }
+  }
+}
